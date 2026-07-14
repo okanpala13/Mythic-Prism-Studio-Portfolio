@@ -354,6 +354,152 @@
 
     .gallery-placeholder span { font-size: 1.75rem; }
 
+    /* ── CASE STUDY ── */
+    #case-study { background: var(--bg); }
+
+    .case-header { text-align: center; margin-bottom: 3rem; }
+    .case-header .section-sub { margin-inline: auto; }
+
+    .case-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      max-width: 1100px;
+      margin: 0 auto;
+      align-items: start;
+    }
+
+    .case-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+    }
+
+    .case-card h3 {
+      font-size: 1rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .palette-row {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.75rem;
+      flex-wrap: wrap;
+    }
+
+    .palette-swatches { display: flex; gap: 0.5rem; }
+
+    .swatch {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .palette-arrow { color: var(--muted); font-size: 1.25rem; }
+
+    .case-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+
+    .case-components {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .case-disclaimer {
+      max-width: 1100px;
+      margin: 2rem auto 0;
+      font-size: 0.75rem;
+      font-style: italic;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    /* ── CHAT MOCKUP ── */
+    .mock-chat {
+      border-radius: 16px;
+      padding: 1.5rem;
+      background:
+        linear-gradient(135deg, rgba(167,139,250,0.14), rgba(56,189,248,0.12), rgba(244,114,182,0.12)),
+        var(--bg);
+      border: 1px solid var(--border);
+      margin-bottom: 1.5rem;
+    }
+
+    .mock-chat-header {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding-bottom: 1rem;
+      margin-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mock-chat-avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--gradient);
+      flex-shrink: 0;
+    }
+
+    .mock-chat-name { font-size: 0.85rem; font-weight: 700; }
+    .mock-chat-status { font-size: 0.7rem; color: var(--accent4); }
+
+    .mock-bubble-row { display: flex; margin-bottom: 0.75rem; }
+    .mock-bubble-row.bot { justify-content: flex-start; }
+    .mock-bubble-row.user { justify-content: flex-end; }
+
+    .mock-bubble {
+      max-width: 78%;
+      padding: 0.6rem 0.9rem;
+      border-radius: 14px;
+      font-size: 0.8rem;
+      line-height: 1.5;
+    }
+
+    .mock-bubble-row.bot .mock-bubble {
+      background: var(--border);
+      color: var(--text);
+      border-bottom-left-radius: 4px;
+    }
+
+    .mock-bubble-row.user .mock-bubble {
+      background: var(--gradient);
+      color: #fff;
+      border-bottom-right-radius: 4px;
+    }
+
+    .mock-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.5rem;
+    }
+
+    .mock-chip {
+      font-size: 0.7rem;
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      border: 1px solid color-mix(in srgb, var(--accent2) 40%, transparent);
+      color: var(--accent2);
+      background: color-mix(in srgb, var(--accent2) 8%, transparent);
+    }
+
+    @media (max-width: 800px) {
+      .case-grid { grid-template-columns: 1fr; }
+    }
+
     /* ── CONTACT ── */
     #contact { text-align: center; }
 
@@ -404,6 +550,7 @@
       <li><a href="#skills">Skills</a></li>
       <li><a href="#proficiency">Proficiency</a></li>
       <li><a href="#gallery">Work</a></li>
+      <li><a href="#case-study">Case Study</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -596,6 +743,72 @@
       <div class="gallery-item"><div class="gallery-placeholder"><span>🖼</span>Image 18</div></div>
       <div class="gallery-item"><div class="gallery-placeholder"><span>🖼</span>Image 19</div></div>
       <div class="gallery-item"><div class="gallery-placeholder"><span>🖼</span>Image 20</div></div>
+    </div>
+  </section>
+
+  <!-- CASE STUDY -->
+  <section id="case-study">
+    <div class="case-header">
+      <div class="section-label">Featured Case Study</div>
+      <h2 class="section-title">Dexter — A Telegram Marketing Bot, Refracted</h2>
+      <p class="section-sub">A brand exploration: taking a plain-text AI chatbot interface and refracting it through Mythic Prism's surreal, gradient-driven visual language.</p>
+    </div>
+
+    <div class="case-grid">
+      <div class="case-card">
+        <h3>Palette &amp; Persona Refraction</h3>
+        <div class="palette-row">
+          <div class="palette-swatches">
+            <div class="swatch" style="background:#229ED9" title="Telegram Blue"></div>
+            <div class="swatch" style="background:#54C7EC" title="Telegram Light Blue"></div>
+            <div class="swatch" style="background:#ffffff" title="Telegram White"></div>
+          </div>
+          <span class="palette-arrow">→</span>
+          <div class="palette-swatches">
+            <div class="swatch" style="background:var(--accent1)" title="Prism Purple"></div>
+            <div class="swatch" style="background:var(--accent2)" title="Prism Blue"></div>
+            <div class="swatch" style="background:var(--accent3)" title="Prism Pink"></div>
+          </div>
+        </div>
+        <p class="case-note">Dexter is an OpenRouter-powered marketing strategist bot that lives inside Telegram's stock blue-and-white chrome. This exploration pushes that flat platform palette into Mythic Prism's purple-to-blue-to-pink gradient, giving the assistant's replies a distinct, brand-owned identity within an otherwise neutral chat shell.</p>
+        <h3>Primitives Touched</h3>
+        <div class="case-components">
+          <span class="tag" style="--c: var(--accent1); border-color: color-mix(in srgb, var(--accent1) 30%, transparent); color: var(--accent1); background: color-mix(in srgb, var(--accent1) 8%, transparent);">ChatBubble</span>
+          <span class="tag" style="--c: var(--accent2); border-color: color-mix(in srgb, var(--accent2) 30%, transparent); color: var(--accent2); background: color-mix(in srgb, var(--accent2) 8%, transparent);">QuickReplyChip</span>
+          <span class="tag" style="--c: var(--accent3); border-color: color-mix(in srgb, var(--accent3) 30%, transparent); color: var(--accent3); background: color-mix(in srgb, var(--accent3) 8%, transparent);">AvatarBadge</span>
+          <span class="tag" style="--c: var(--accent4); border-color: color-mix(in srgb, var(--accent4) 30%, transparent); color: var(--accent4); background: color-mix(in srgb, var(--accent4) 8%, transparent);">StatusPill</span>
+          <span class="tag" style="--c: var(--accent5); border-color: color-mix(in srgb, var(--accent5) 30%, transparent); color: var(--accent5); background: color-mix(in srgb, var(--accent5) 8%, transparent);">ConversationHeader</span>
+        </div>
+      </div>
+
+      <div class="case-card">
+        <h3>Conversation Mockup</h3>
+        <div class="mock-chat">
+          <div class="mock-chat-header">
+            <div class="mock-chat-avatar"></div>
+            <div>
+              <div class="mock-chat-name">Dexter — Marketing Strategist</div>
+              <div class="mock-chat-status">● online</div>
+            </div>
+          </div>
+          <div class="mock-bubble-row bot">
+            <div class="mock-bubble">Tell me your niche, target audience, and campaign goal — I'll shape a strategy around them.</div>
+          </div>
+          <div class="mock-bubble-row user">
+            <div class="mock-bubble">Handmade candles, eco-conscious millennials, more repeat buyers.</div>
+          </div>
+          <div class="mock-bubble-row bot">
+            <div class="mock-bubble">
+              Here's a repeat-purchase play: a scent-refill subscription teased across Reels, with a loyalty chip for early access.
+              <div class="mock-chips">
+                <span class="mock-chip">Refine Audience</span>
+                <span class="mock-chip">See Full Plan</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="case-note">Concept exploration built on the publicly shared "Dexter" Telegram bot (niche / audience / goal inputs, OpenRouter-driven replies) — a demonstration of how Mythic Prism's studio style could reinterpret an existing chatbot's visual identity, not a claim of client work performed on the project.</p>
+      </div>
     </div>
   </section>
 
